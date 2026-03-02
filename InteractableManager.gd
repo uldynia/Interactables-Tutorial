@@ -1,11 +1,13 @@
-extends Node
-
-
-# Called when the node enters the scene tree for the first time.
+class_name InteractableManager extends Node
+static var instance
 func _ready() -> void:
-	pass # Replace with function body.
+	if(instance == null):
+		instance = self
+	else:
+		printerr("InteractableManager already exists!")
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+@export var _p_button : PackedScene
+func AddButton(_interactable : Interactable):
+	pass
+func RemoveButton(_interactable : Interactable):
 	pass
