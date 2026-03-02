@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ckww6hb0viwdk" path="res://icon.svg" id="2_e2o6t"]
 [ext_resource type="Script" uid="uid://c1rmn6hofrqcs" path="res://InteractableManager.gd" id="3_fc0e3"]
 [ext_resource type="Script" uid="uid://c677ayhqsw1bw" path="res://interactable.gd" id="4_7jktm"]
+[ext_resource type="PackedScene" uid="uid://xeqp42oysd10" path="res://InteractableButton/InteractableButton.tscn" id="4_ryrav"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_feb5d"]
 size = Vector2(128, 128)
@@ -61,6 +62,7 @@ offset_bottom = 81.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_fc0e3")
+_p_button = ExtResource("4_ryrav")
 
 [node name="Interactable" type="Area2D" parent="." unique_id=576786332]
 position = Vector2(352, -83)
