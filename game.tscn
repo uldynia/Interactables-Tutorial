@@ -24,6 +24,7 @@ size = Vector2(20, 20)
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1687275689]
 position = Vector2(-365, -65)
+collision_layer = 17
 script = ExtResource("1_80nbo")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1235320403]
@@ -63,6 +64,7 @@ script = ExtResource("3_fc0e3")
 
 [node name="Interactable" type="Area2D" parent="." unique_id=576786332]
 position = Vector2(352, -83)
+collision_layer = 16
 script = ExtResource("4_7jktm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Interactable" unique_id=1730993027]

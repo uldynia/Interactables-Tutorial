@@ -1,11 +1,11 @@
 extends Area2D
 
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	body_entered.connect(_entered)
+	body_exited.connect(_exited)
+	
+func _entered(body: Node2D):
+	print("Hello!")
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _exited(body: Node2D):
+	print("Goodbye!")
